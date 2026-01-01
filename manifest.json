@@ -1,0 +1,11 @@
+{
+  "id": "planner-archiver",
+  "name": "Planner Archiver",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Automatically archive day planner logs based on configurable rules. Keep your daily notes organized!",
+  "author": "Planner Archiver Team",
+  "authorUrl": "https://github.com/your-username/planner-archiver",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}
